@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>網站已搬家｜知行星系：五顆星球</title>
+<script>
+/* 舊網址 spell0227.github.io/<舊repo>/... 沒有對應的轉址頁時，照同一張對照表轉到新網站。
+   對照表要和 tools/make_redirects.py 的 MAP 一致。 */
+(function(){
+  var NEW='https://jh-islands.web.app', MAP={
+    'jh-islands':'jh-islands','bio-islands':'bio-islands','math-islands':'math-islands',
+    'sci-islands':'sci-islands','social-islands':'social-islands','chinese-islands':'chinese-islands',
+    'english-islands':'english-islands','jh-games':'jh-games','jh-battle':'jh-games/battle',
+    'jh-hospital':'jh-games/bio/hospital','jh-rich':'jh-life/rich','jh-life':'jh-life'};
+  var m=location.pathname.match(/^\/([^\/]+)(\/.*)?$/);
+  if(m&&MAP.hasOwnProperty(m[1])) location.replace(NEW+'/'+MAP[m[1]]+(m[2]||'/')+location.search+location.hash);
+})();
+</script>
+</head>
+<body style="font-family:system-ui,sans-serif;padding:2em;line-height:1.7">
+<h1>找不到這個網頁</h1>
+<p>國中學習島嶼星球、遊戲樂園等五顆星球已經搬到新網址：<br>
+<a href="https://jh-islands.web.app/">https://jh-islands.web.app/</a></p>
+</body>
+</html>
