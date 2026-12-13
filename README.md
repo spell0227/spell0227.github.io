@@ -33,3 +33,9 @@
 			<br>
 <div id= "src"> idea from Chihhsiang Chien</div>
 		<p>
+
+## 舊網址轉址（2026-12-13）
+國中學習島嶼星球等五顆星球原本放在 `spell0227.github.io/<repo>/`（各 repo 自己的 GitHub Pages），現在搬到 https://jh-islands.web.app/ 。
+這個 repo 的 `jh-islands/`、`jh-games/`、`math-islands/`… 資料夾都是轉址頁（canonical + meta refresh + JS，網址後面的 `?…#…` 會帶過去），
+其他沒對到的舊網址由 `404.html` 轉。舊 repo 的 GitHub Pages 要保持關閉，這些轉址頁才會生效。
+新網站多了網頁時重跑：`python3 tools/make_redirects.py <jh-planets 組好的 _site>`。
